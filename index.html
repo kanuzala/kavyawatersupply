@@ -338,7 +338,7 @@ function cbT(a){var t=today(),day=cbd||t,ev=[];
  if(bef)h+=`<div class="mu" style="margin:0 6px 8px">શરૂઆતનું બેલેન્સ: ${inr(bef)}</div>`;
  if(!L.length){h+=`<div class="card" style="padding:0;overflow:hidden">${cbp=="d"?band(day):""}<div class="cbe"><div style="font-size:64px">📒</div><div class="et">${cbp=="d"?fd(day)+" ની કોઈ એન્ટ્રી નથી":"આ સમયગાળામાં કોઈ એન્ટ્રી નથી"}</div><div class="mu">ગ્રાહકની જમા અને ખર્ચ નોંધાય ત્યારે અહીં આપોઆપ આવશે.</div></div></div>`}
  else{h+=`<div class="card" style="padding:0;overflow:hidden">`;var ld="";for(var i=L.length-1;i>=0;i--){var e=L[i];if(e.d!=ld){h+=band(e.d,DT[e.d]);ld=e.d}h+=`<div class="cbr"><div class="cbi ${e.k}">${e.k=="in"?"↓":"↑"}</div><div class="cbm"><b>${esc(e.t)}</b>${e.n?`<div class="mu">${esc(e.n)}</div>`:""}</div><div class="cba"><b class="${e.k=="in"?"pos":"neg"}">${e.k=="in"?"+":"−"}${inr(e.a)}</b><div class="mu">બેલેન્સ ${inr(e.b)}</div></div></div>`}h+=`</div>`}
- h+=`<div class="mu" style="margin:4px 6px">જમા = ગ્રાહકો પાસેથી મળેલા પૈસા, ખર્ચ = ખર્ચ ટૅબમાં નોંધેલા.</div><div style="height:70px"></div><button class="fab" onclick="go('exp')">💸 ખર્ચ ઉમેરો</button>`;
+ h+=`<div class="mu" style="margin:4px 6px">જમા = ગ્રાહકો પાસેથી મળેલા પૈસા, ખર્ચ = ખર્ચ ટૅબમાં નોંધેલા.</div>`;
  a.innerHTML=h}
 function names(){var u={};D.bills.forEach(function(b){u[b.name]=1});return Object.keys(u).map(function(n){return '<option value="'+esc(n)+'">'}).join("")}
 var cuts=[],qcut=0;
